@@ -1,0 +1,4 @@
+# Things I Found Tricky
+
+1. Filtering and grouping data using Pandas.
+2. Creating and customizing plots using Seaborn.
